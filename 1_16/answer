@@ -1,0 +1,5 @@
+Application URL: https://nginx-b1def.containers.snapdeploy.app/
+
+I deployed the NGINX web server using the nginx:latest Docker image on the SnapDeploy cloud platform. 
+I configured the container to use port 80 and selected the free hosting plan with 512 MB of RAM.
+After deployment, I verified that the application was running successfully by accessing the public URL and viewing the default "Welcome to nginx!" page.
